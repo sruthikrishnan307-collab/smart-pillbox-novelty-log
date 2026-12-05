@@ -1,4 +1,3 @@
-@"
 __pycache__/
 *.py[cod]
 .venv/
@@ -6,4 +5,4 @@ venv/
 .env
 *.db
 *.db-journal
-"@ | Set-Content .gitignore
+*_backup.py
